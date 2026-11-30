@@ -41,9 +41,32 @@ soma:
     j menu
 
 subtracao:
-    # TODO: implementar subtracao de dois numeros
     li $v0, 4
-    la $a0, msg_nao_impl
+    la $a0, msg_num1
+    syscall
+    li $v0, 5
+    syscall
+    move $t1, $v0
+
+    li $v0, 4
+    la $a0, msg_num2
+    syscall
+    li $v0, 5
+    syscall
+    move $t2, $v0
+
+    sub $t3, $t1, $t2
+
+    li $v0, 4
+    la $a0, msg_res
+    syscall
+
+    li $v0, 1
+    move $a0, $t3
+    syscall
+
+    li $v0, 4
+    la $a0, quebra
     syscall
     j menu
 
