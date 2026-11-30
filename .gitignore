@@ -1,0 +1,17 @@
+# Binarios do simulador MARS
+*.jar
+
+# Arquivos temporarios e backups
+*.tmp
+*.bak
+*.log
+*~
+
+# Sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# IDEs e editores
+.vscode/
+.idea/
