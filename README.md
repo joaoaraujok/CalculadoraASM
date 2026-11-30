@@ -6,12 +6,11 @@ Calculadora interativa em linha de comando desenvolvida em Assembly MIPS para o 
 
 | Opção | Operação | Rótulo | Status |
 | :---: | :--- | :--- | :--- |
-| `1` | Soma de dois números | `soma` | Pendente |
-| `2` | Subtração de dois números | `subtracao` | Pendente |
+| `1` | Soma de dois números | `soma` | Implementada |
+| `2` | Subtração de dois números | `subtracao` | Implementada |
 | `3` | Multiplicação de dois números | `multiplicacao` | Implementada |
 | `4` | Divisão entre dois números | `divisao` | Pendente |
 | `5` | Radiciação | `radiciacao` | Pendente |
-| `0` | Sair | `sair` | Implementada |
 
 ## Pré-requisitos
 
