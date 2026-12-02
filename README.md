@@ -9,8 +9,8 @@ Calculadora interativa em linha de comando desenvolvida em Assembly MIPS para o 
 | `1` | Soma de dois números | `soma` | Implementada |
 | `2` | Subtração de dois números | `subtracao` | Implementada |
 | `3` | Multiplicação de dois números | `multiplicacao` | Implementada |
-| `4` | Divisão entre dois números | `divisao` | Pendente |
-| `5` | Radiciação | `radiciacao` | Pendente |
+| `4` | Divisão entre dois números | `divisao` | Implementada |
+| `5` | Radiciação | `radiciacao` | Implementada |
 
 ## Pré-requisitos
 
